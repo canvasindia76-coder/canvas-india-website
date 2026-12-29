@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="calledAUX logo">
+<g fill="none" stroke="#f5f2ed" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M260 62 A112 112 0 1 0 260 238" stroke-width="38"/>
+<path d="M300 228 L390 68 L480 228 M344 150 H436" stroke-width="38"/>
+<path d="M520 70 L690 230 M690 70 L520 230" stroke-width="38"/>
+</g>
+<g stroke="#f5f2ed" stroke-width="16" stroke-linecap="round">
+<path d="M292 150 V150 M326 126 V174 M360 104 V196 M394 132 V168 M428 116 V184 M462 92 V208 M496 122 V178 M530 138 V162"/>
+</g>
+</svg>

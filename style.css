@@ -18,3 +18,7 @@ h2{font:600 clamp(45px,7vw,88px)/.98 'Space Grotesk';letter-spacing:-3px;margin-
 .contact h2{margin-bottom:20px}.contact p{color:var(--muted);font-size:17px}.contact-note{margin:8px 0 25px}
 footer{display:flex;justify-content:space-between;gap:20px;padding:30px 8vw;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}footer strong{color:var(--text)}
 @media(max-width:700px){.navbar{padding:12px 5vw;align-items:flex-start;gap:12px;flex-direction:column}.logo img{width:34px;height:34px}.logo{font-size:19px}nav{gap:14px;font-size:11px;flex-wrap:wrap}.hero{padding:160px 5vw 85px}.hero-logo{width:105px;height:105px}h1{letter-spacing:-5px}.section{padding:85px 5vw;grid-template-columns:1fr;gap:25px}.work-grid{grid-template-columns:1fr}.work-grid article{min-height:180px}.quote{padding:100px 6vw}.showcase-line{display:grid;grid-template-columns:1fr}footer{flex-direction:column;padding:25px 5vw}}
+
+/* Founder portrait */
+.founder{grid-template-columns:150px minmax(220px,340px) minmax(0,1fr);align-items:start}.founder-photo{width:100%;max-width:340px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}.founder-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 35%}.founder-copy>p:not(.event-kicker){max-width:760px;color:#c6c1b8;font-size:18px}
+@media(max-width:700px){.founder{grid-template-columns:1fr}.founder-photo{max-width:340px}}
